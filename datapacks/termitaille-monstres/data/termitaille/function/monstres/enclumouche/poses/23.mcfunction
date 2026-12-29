@@ -1,0 +1,12 @@
+# Enclumouche, animation « chute », pose 12
+scoreboard players set @s moteur.pose 24
+scoreboard players add @s moteur.suite 1
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0f,1.02734f,-0.0491f],left_rotation:[-0.0305f,0f,0f,0.9995f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,1.26254f,1.0966f],left_rotation:[0.0423f,0f,0f,0.9991f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-0.3271f,1.84844f,0.9805f],left_rotation:[-0.1313f,-0.1176f,0.2178f,0.9599f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.3271f,1.84844f,0.9805f],left_rotation:[-0.1313f,0.1176f,-0.2178f,0.9599f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.1776f,1.40464f,0.1516f],left_rotation:[-0.0582f,0.0129f,0.1874f,0.9805f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9557f,1.41494f,-0.4947f],left_rotation:[-0.0582f,0.0129f,0.1874f,0.9805f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.1776f,1.40464f,0.1516f],left_rotation:[-0.0582f,-0.0129f,-0.1874f,0.9805f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.9557f,1.41494f,-0.4947f],left_rotation:[-0.0582f,-0.0129f,-0.1874f,0.9805f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s rotated ~ 0 run function termitaille:monstres/enclumouche/coup/chute_12

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "termitaille:armures/ouvriere_tete",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "termitaille:armures/ouvriere_torse",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "termitaille:armures/ouvriere_jambieres",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "termitaille:armures/ouvriere_pieds",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Piochon, animation « attack », pose 9
+scoreboard players set @s moteur.pose 10
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0f,-0.7646f,0.1782f],left_rotation:[0.0087f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[-0.3292f,-0.3471f,0.2007f],left_rotation:[-0.168f,-0.0368f,0.3326f,0.9273f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.2315f,-0.3002f,0.2003f],left_rotation:[-0.1671f,0.0483f,-0.1042f,0.9792f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.2475f,-1.5009f,0.5145f],left_rotation:[-0.1844f,0.1058f,-0.0316f,0.9766f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.3289f,-1.4173f,0.1204f],left_rotation:[-0.2323f,-0.0246f,0.0595f,0.9705f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.1375f,-1.7324f,0.0375f],left_rotation:[0f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.0129f,-1.3287f,-0.4096f],left_rotation:[0.1005f,-0.0226f,0.0001f,0.9947f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

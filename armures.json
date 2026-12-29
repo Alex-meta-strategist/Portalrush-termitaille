@@ -1,0 +1,32 @@
+{
+  "ouvriere": {
+    "nom": "Armure d'Ouvrière",
+    "affinite": "sculk",
+    "matiere": "iron",
+    "description": "La colonie en donne une à chaque nouveau. Avec un matricule",
+    "pieces": {
+      "tete": "Casque d'Ouvrière",
+      "torse": "Carapace d'Ouvrière",
+      "jambieres": "Jambières d'Ouvrière",
+      "pieds": "Bottes d'Ouvrière"
+    },
+    "raretes": {
+      "tete": "rare",
+      "torse": "epic",
+      "jambieres": "rare",
+      "pieds": "uncommon"
+    },
+    "enchantements": {
+      "toutes": {
+        "protection": 1,
+        "unbreaking": 2
+      },
+      "torse": {
+        "blast_protection": 2
+      },
+      "pieds": {
+        "feather_falling": 2
+      }
+    }
+  }
+}

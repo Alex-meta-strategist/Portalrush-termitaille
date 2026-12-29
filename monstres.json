@@ -1,0 +1,785 @@
+{
+  "monstres": {
+    "piochon": {
+      "nom": "Piochon",
+      "couleur": "gold",
+      "corps": "husk",
+      "echelle": 0.85,
+      "vie": 66,
+      "armure": 4,
+      "affinites": {
+        "sculk": 8
+      },
+      "vitesse": 0.31,
+      "vue": 34,
+      "stabilite": 0,
+      "garde": {
+        "reveil": 14,
+        "pas": 0.22
+      },
+      "distances": {
+        "arret": 1.5,
+        "proche": 2.1,
+        "moyen": 3.4,
+        "loin": 9
+      },
+      "sons": {
+        "repos": [
+          "entity.silverfish.ambient",
+          0.7,
+          0.7
+        ],
+        "blesse": [
+          "entity.silverfish.hurt",
+          0.9,
+          0.7
+        ],
+        "mort": [
+          "entity.silverfish.death",
+          1,
+          0.6
+        ]
+      },
+      "attaques": {
+        "attack": {
+          "vise": 5,
+          "coups": {
+            "9": [
+              {
+                "frappe": [
+                  "^ ^.6 ^1.3",
+                  1.4,
+                  1.9
+                ]
+              },
+              {
+                "son": [
+                  "block.stone.hit",
+                  1,
+                  0.8
+                ]
+              },
+              {
+                "particules": [
+                  "block{block_state:\"minecraft:packed_mud\"}",
+                  "^ ^.2 ^1.4",
+                  ".3 .1 .3",
+                  0.1,
+                  8
+                ]
+              }
+            ]
+          },
+          "repos": [
+            16,
+            30
+          ]
+        },
+        "swing": {
+          "vise": 5,
+          "coups": {
+            "10": [
+              {
+                "frappe": [
+                  "^ ^.6 ^1.2",
+                  1.7,
+                  1.9
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.sweep",
+                  0.7,
+                  1.4
+                ]
+              }
+            ]
+          },
+          "repos": [
+            16,
+            30
+          ]
+        },
+        "spawn": {
+          "vise": 0,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "block.packed_mud.break",
+                  1,
+                  0.8
+                ]
+              },
+              {
+                "particules": [
+                  "block{block_state:\"minecraft:packed_mud\"}",
+                  "~ ~.2 ~",
+                  ".4 .2 .4",
+                  0.1,
+                  24
+                ]
+              }
+            ]
+          },
+          "repos": [
+            4,
+            10
+          ]
+        }
+      },
+      "choix": [
+        {
+          "quand": "proche",
+          "chance": 50,
+          "action": "attack"
+        },
+        {
+          "quand": "proche",
+          "action": "swing"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "clay_ball",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "objet": "iron_nugget",
+          "min": 1,
+          "max": 4,
+          "chance": 0.4
+        }
+      ]
+    },
+    "mechecourte": {
+      "nom": "Mèchecourte",
+      "couleur": "red",
+      "corps": "husk",
+      "echelle": 1.12,
+      "vie": 74,
+      "armure": 8,
+      "affinites": {
+        "sculk": 10
+      },
+      "vitesse": 0.27,
+      "vue": 38,
+      "stabilite": 0.3,
+      "garde": {
+        "reveil": 20,
+        "pas": 0.18
+      },
+      "distances": {
+        "arret": 2.2,
+        "proche": 2.8,
+        "moyen": 5.5,
+        "loin": 18
+      },
+      "sons": {
+        "repos": [
+          "entity.pillager.ambient",
+          0.9,
+          0.8
+        ],
+        "blesse": [
+          "entity.pillager.hurt",
+          1,
+          0.8
+        ],
+        "mort": [
+          "entity.pillager.death",
+          1.1,
+          0.8
+        ]
+      },
+      "attaques": {
+        "lancer": {
+          "vise": 11,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.tnt.primed",
+                  0.9,
+                  1.5
+                ]
+              }
+            ],
+            "12": [
+              {
+                "pouvoir": "lancer"
+              },
+              {
+                "son": [
+                  "entity.snowball.throw",
+                  1,
+                  0.5
+                ]
+              }
+            ]
+          },
+          "repos": [
+            44,
+            70
+          ]
+        },
+        "crochet": {
+          "vise": 7,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.pillager.celebrate",
+                  0.8,
+                  0.8
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^.9 ^1.6",
+                  1.7,
+                  2.8
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.sweep",
+                  0.9,
+                  0.8
+                ]
+              }
+            ]
+          },
+          "repos": [
+            18,
+            32
+          ]
+        },
+        "spawn": {
+          "vise": 0,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.pillager.celebrate",
+                  1,
+                  0.8
+                ]
+              }
+            ]
+          },
+          "repos": [
+            4,
+            10
+          ]
+        }
+      },
+      "choix": [
+        {
+          "quand": "proche",
+          "action": "crochet"
+        },
+        {
+          "quand": "loin",
+          "chance": 60,
+          "action": "lancer"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "gunpowder",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "objet": "gold_nugget",
+          "min": 2,
+          "max": 6,
+          "chance": 0.6
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 2,
+          "chance": 0.3
+        }
+      ]
+    },
+    "enclumouche": {
+      "nom": "Enclumouche",
+      "couleur": "dark_aqua",
+      "corps": "ravager",
+      "echelle": 0.85,
+      "vie": 80,
+      "armure": 10,
+      "affinites": {
+        "sculk": 15
+      },
+      "vitesse": 0.28,
+      "vue": 38,
+      "stabilite": 0.5,
+      "garde": {
+        "reveil": 18,
+        "pas": 0.2
+      },
+      "distances": {
+        "arret": 2.2,
+        "proche": 3.0,
+        "moyen": 5,
+        "loin": 12
+      },
+      "sons": {
+        "repos": [
+          "entity.bee.loop",
+          0.8,
+          0.5
+        ],
+        "blesse": [
+          "entity.bee.hurt",
+          1.1,
+          0.5
+        ],
+        "mort": [
+          "entity.bee.death",
+          1.3,
+          0.4
+        ]
+      },
+      "attaques": {
+        "bite": {
+          "vise": 6,
+          "coups": {
+            "10": [
+              {
+                "frappe": [
+                  "^ ^.9 ^1.8",
+                  1.6,
+                  2.4
+                ]
+              },
+              {
+                "son": [
+                  "entity.fox.bite",
+                  0.9,
+                  0.7
+                ]
+              }
+            ]
+          },
+          "repos": [
+            18,
+            32
+          ]
+        },
+        "chute": {
+          "vise": 10,
+          "coups": {
+            "1": [
+              {
+                "son": [
+                  "block.beehive.work",
+                  1.6,
+                  0.6
+                ]
+              }
+            ],
+            "4": [
+              {
+                "pouvoir": "decoller"
+              }
+            ],
+            "5": [
+              {
+                "pouvoir": "monter"
+              }
+            ],
+            "6": [
+              {
+                "pouvoir": "monter"
+              }
+            ],
+            "7": [
+              {
+                "pouvoir": "monter"
+              }
+            ],
+            "8": [
+              {
+                "pouvoir": "monter"
+              },
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "9": [
+              {
+                "pouvoir": "monter"
+              },
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "10": [
+              {
+                "pouvoir": "monter"
+              },
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "11": [
+              {
+                "pouvoir": "monter"
+              },
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "12": [
+              {
+                "pouvoir": "monter"
+              },
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "13": [
+              {
+                "pouvoir": "suivre"
+              },
+              {
+                "pouvoir": "menacer"
+              }
+            ],
+            "14": [
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "15": [
+              {
+                "pouvoir": "suivre"
+              }
+            ],
+            "16": [
+              {
+                "pouvoir": "suivre"
+              },
+              {
+                "pouvoir": "menacer"
+              }
+            ],
+            "17": [
+              {
+                "pouvoir": "suivre"
+              },
+              {
+                "son": [
+                  "block.anvil.place",
+                  1.2,
+                  0.6
+                ]
+              }
+            ],
+            "19": [
+              {
+                "pouvoir": "menacer"
+              }
+            ],
+            "22": [
+              {
+                "pouvoir": "tomber"
+              }
+            ],
+            "23": [
+              {
+                "pouvoir": "tomber"
+              }
+            ],
+            "24": [
+              {
+                "pouvoir": "tomber"
+              }
+            ],
+            "25": [
+              {
+                "pouvoir": "tomber"
+              }
+            ],
+            "26": [
+              {
+                "pouvoir": "ecraser"
+              }
+            ]
+          },
+          "repos": [
+            26,
+            40
+          ],
+          "pause_pouvoir": 150
+        }
+      },
+      "choix": [
+        {
+          "quand": "pouvoir",
+          "action": "chute"
+        },
+        {
+          "quand": "proche",
+          "action": "bite"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "iron_nugget",
+          "min": 3,
+          "max": 9
+        },
+        {
+          "objet": "raw_iron",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 2,
+          "chance": 0.4
+        }
+      ]
+    },
+    "pangolosse": {
+      "nom": "Pangolosse",
+      "couleur": "gold",
+      "corps": "ravager",
+      "echelle": 1.25,
+      "vie": 1000,
+      "armure": 32,
+      "affinites": {
+        "sculk": 44
+      },
+      "vitesse": 0.25,
+      "vue": 60,
+      "stabilite": 1,
+      "chef": true,
+      "craint_pas_le_feu": true,
+      "garde": {
+        "reveil": 25,
+        "pas": 0.18
+      },
+      "distances": {
+        "arret": 3.4,
+        "proche": 4.8,
+        "moyen": 7.5,
+        "loin": 32
+      },
+      "sons": {
+        "repos": [
+          "entity.sniffer.idle",
+          1.8,
+          0.6
+        ],
+        "blesse": [
+          "entity.armadillo.hurt_reduced",
+          1.4,
+          0.6
+        ],
+        "mort": [
+          "entity.sniffer.death",
+          2,
+          0.5
+        ]
+      },
+      "attaques": {
+        "bite": {
+          "vise": 7,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.sniffer.sniffing",
+                  1.4,
+                  0.8
+                ]
+              }
+            ],
+            "10": [
+              {
+                "frappe": [
+                  "^ ^1 ^3.4",
+                  2.1,
+                  5.6
+                ]
+              },
+              {
+                "son": [
+                  "entity.fox.bite",
+                  1.6,
+                  0.4
+                ]
+              }
+            ]
+          },
+          "repos": [
+            18,
+            30
+          ]
+        },
+        "langue_fouet": {
+          "vise": 9,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.frog.ambient",
+                  1.8,
+                  0.4
+                ]
+              }
+            ],
+            "12": [
+              {
+                "frappe": [
+                  "^ ^1 ^3.6",
+                  1.5,
+                  4.6
+                ]
+              },
+              {
+                "frappe": [
+                  "^ ^1 ^5.8",
+                  1.5,
+                  4.6
+                ]
+              },
+              {
+                "frappe": [
+                  "^ ^1 ^7.6",
+                  1.4,
+                  4.6
+                ]
+              },
+              {
+                "son": [
+                  "entity.frog.tongue",
+                  2,
+                  0.5
+                ]
+              },
+              {
+                "pouvoir": "manger"
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ]
+        },
+        "boule_entrer": {
+          "vise": 15,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.armadillo.roll",
+                  2,
+                  0.5
+                ]
+              }
+            ],
+            "8": [
+              {
+                "son": [
+                  "entity.sniffer.digging",
+                  1.6,
+                  0.6
+                ]
+              }
+            ],
+            "17": [
+              {
+                "pouvoir": "partir"
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ],
+          "pause_pouvoir": 520
+        }
+      },
+      "choix": [
+        {
+          "quand": "pouvoir",
+          "action": "boule_entrer"
+        },
+        {
+          "quand": "proche",
+          "chance": 60,
+          "action": "bite"
+        },
+        {
+          "quand": "proche",
+          "action": "langue_fouet"
+        },
+        {
+          "quand": "moyen",
+          "chance": 85,
+          "action": "langue_fouet"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "golden_apple",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "objet": "armadillo_scute",
+          "min": 3,
+          "max": 7
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 4
+        },
+        {
+          "objet": "gold_ingot",
+          "min": 1,
+          "max": 4
+        }
+      ]
+    }
+  },
+  "charger": [
+    "scoreboard objectives add termitaille.monstres.var dummy",
+    "scoreboard players set #2 termitaille.monstres.var 2",
+    "scoreboard players set #18 termitaille.monstres.var 18",
+    "scoreboard players set #360 termitaille.monstres.var 360",
+    "# la TNT lancée : temps de vol, puis de mèche, et vitesse en millièmes de bloc",
+    "scoreboard objectives add termitaille.monstres.vol dummy",
+    "scoreboard objectives add termitaille.monstres.vx dummy",
+    "scoreboard objectives add termitaille.monstres.vy dummy",
+    "scoreboard objectives add termitaille.monstres.vz dummy",
+    "# Pangolosse en boule : direction, rebonds faits, temps écoulé ; et l'instant où un joueur peut de nouveau être renversé",
+    "scoreboard objectives add termitaille.monstres.cap dummy",
+    "scoreboard objectives add termitaille.monstres.rebonds dummy",
+    "scoreboard objectives add termitaille.monstres.temps dummy",
+    "scoreboard objectives add termitaille.monstres.dernier dummy",
+    "scoreboard objectives add termitaille.monstres.touche dummy"
+  ],
+  "tick": [
+    "# la TNT en vol ou posée",
+    "execute as @e[type=minecraft:block_display,tag=termitaille.tnt] at @s run function termitaille:monstres/tnt/tick",
+    "# Pangolosse en boule, puis sur le dos",
+    "execute as @e[type=minecraft:ravager,tag=termitaille.roule] at @s run function termitaille:monstres/pangolosse/pouvoir/rouler",
+    "execute as @e[type=minecraft:ravager,tag=termitaille.etourdi] at @s run function termitaille:monstres/pangolosse/pouvoir/etourdi"
+  ]
+}

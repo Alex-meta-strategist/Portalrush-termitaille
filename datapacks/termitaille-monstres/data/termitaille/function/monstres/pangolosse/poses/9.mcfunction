@@ -1,0 +1,10 @@
+# Pangolosse, animation « bite », pose 9
+scoreboard players set @s moteur.pose 10
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.0621f,-1.4878f,0.8927f],left_rotation:[-0.0243f,0f,0f,0.9997f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0f,-1.393f,1.4206f],left_rotation:[-0.0017f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.2497f,-1.4891f,2.5211f],left_rotation:[-0.0089f,-0.1552f,-0.1389f,0.978f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.453f,-1.9316f,2.7828f],left_rotation:[-0.0241f,-0.1529f,-0.1414f,0.9778f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.5307f,-1.8656f,3.0653f],left_rotation:[-0.0241f,-0.1529f,-0.1414f,0.9778f],scale:[0.01f,0.01f,0.01f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.5625f,-1.8715f,0.9289f],left_rotation:[0.2503f,0f,0f,0.9682f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[0.5625f,-1.784f,0.682f],left_rotation:[0.1844f,0f,0f,0.9829f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

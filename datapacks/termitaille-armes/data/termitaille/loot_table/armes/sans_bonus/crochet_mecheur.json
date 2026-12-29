@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "termitaille:armes/crochet_mecheur",
+              "minecraft:item_name": {
+                "text": "Crochet de Mèchecourte",
+                "color": "red"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "Un coup sur quatre fait sauter un pétard sur la cible",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "Peu commun, niveau 1",
+                  "color": "#f2e35c",
+                  "italic": false
+                },
+                [
+                  "",
+                  {
+                    "text": "",
+                    "font": "affinites:icones",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": " +4 Sculk",
+                    "color": "#2fd6dc",
+                    "italic": false
+                  }
+                ]
+              ],
+              "minecraft:custom_data": {
+                "arme": "termitaille:crochet_mecheur",
+                "affinites": {
+                  "sculk": 4
+                }
+              },
+              "minecraft:rarity": "uncommon",
+              "minecraft:max_stack_size": 1,
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "amount": 4,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "amount": -2.4,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:max_damage": 1000
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

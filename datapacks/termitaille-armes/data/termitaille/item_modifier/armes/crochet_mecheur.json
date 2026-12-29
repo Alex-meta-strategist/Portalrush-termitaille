@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Un coup sur quatre fait sauter un pétard sur la cible",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Peu commun, niveau 1",
+        "color": "#f2e35c",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +4 Sculk",
+          "color": "#2fd6dc",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "termitaille:crochet_mecheur",
+      "affinites": {
+        "sculk": 4
+      }
+    },
+    "minecraft:rarity": "uncommon"
+  }
+}

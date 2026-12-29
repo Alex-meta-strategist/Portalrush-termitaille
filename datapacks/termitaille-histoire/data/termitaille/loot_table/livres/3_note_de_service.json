@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Note de service"
+                },
+                "author": "La colonie",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Bienvenue aux nouveaux ouvriers roses à deux pattes.\n\nVous creusez mal mais avec beaucoup d'entrain."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Merci d'apporter le bois au magasin et de ne plus faire boum dans la pouponnière."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "En cas de bruit de roulement :\n\n1. ne pas courir en ligne droite,\n2. laisser passer,\n3. compter les absents."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

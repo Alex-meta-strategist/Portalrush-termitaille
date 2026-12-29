@@ -1,0 +1,41 @@
+"""Piochon : petit termite mineur, casque à lampe et pioche plus grande que lui."""
+from commun import *
+M = Monstre("piochon", graine=5); matieres(M)
+M.bipede(hanches=6, epaules=11, ecart_epaules=4.5, ecart_jambes=2.2, tete=11.5, taille=7)
+M.cube("body", "bassin", (-3, 5, -2), (6, 3, 4), "chitine")
+M.cube("torso", "thorax", (-3.5, 7.2, -2.5), (7, 5, 5), "chitine", dessous=("chitine_pale", 2))
+M.cube("torso", "bretelle", (-3.5, 7.4, -2.5), (7, 5, 5), "cuir", gonfle=.3, franges=4)
+M.os("abdomen", (0, 7, 2), "body", rot=(-12, 0, 0))
+M.cube("abdomen", "abdomen_1", (-4, 3, 1.5), (8, 7, 5), "chitine_pale", dessus=("chitine", 2))
+M.cube("abdomen", "abdomen_2", (-3.5, 3, 6), (7, 6, 4), "chitine_pale", dessus=("chitine", 3))
+M.cube("abdomen", "abdomen_3", (-2, 3.6, 9.6), (4, 4, 2), "chitine")
+M.souple("abdomen", (0, 6, 11), raideur=120, amorti=9, bornes=(-20, 14))
+M.cube("head", "tete", (-5, 11.5, -5), (10, 8, 9), "chitine", dessous=("chitine_pale", 2), motifs=[
+    dessin(["nnn....nnn", "nbn....nbn", "nnn....nnn"], {"n": ("noir", 0), "b": ("blanc", 2)}, v=3), dessin(["..nnnn.."], {"n": ("noir", 1)}, u=1, v=7)])
+M.paire("head", "mandibule", (1.2, 11, -8), (2, 2, 4), "chitine_noire", tourne=(0, 18, 0))
+M.paire("head", "croc", (.8, 11.2, -9.4), (1, 1, 2), "os", tourne=(0, 34, 0))
+M.cube("head", "casque", (-5, 17, -5), (10, 4, 9), "acier", gonfle=.5)
+M.cube("head", "visiere", (-5, 16.8, -7.4), (10, 1, 3), "acier", gonfle=.4)
+M.cube("head", "lampe_pied", (-2, 18, -6.6), (4, 4, 1), "chitine_noire")
+M.os("fx_lampe", (0, 20, -6), "head")
+M.cube("fx_lampe", "lampe", (-1.5, 18.5, -7.6), (3, 3, 1), "lampe", gonfle=.1)
+for c, s in ((1, "_right"), (-1, "_left")):
+    M.os("antenne" + s, (3 * c, 20.5, -4), "head", rot=(24, 0, -26 * c))
+    M.cube("antenne" + s, "antenne" + s, (3 * c - .5, 20.5, -4.5), (1, 6, 1), "chitine_noire")
+    M.cube("antenne" + s, "boule" + s, (3 * c - 1, 26, -5), (2, 2, 2), "chitine")
+    M.souple("antenne" + s, (3 * c, 27, -5), raideur=140, amorti=6, bornes=(-40, 40))
+M.membre("arm", 2, 2, "chitine", haut=1); M.membre("forearm", 2, 2, "chitine_noire", haut=.5, gonfle=.15); M.membre("main", 3, 3, "chitine_noire", haut=.5, longueur=2)
+M.os("pioche", (4.5, 3.4, -.5), "main_right")
+M.cube("pioche", "manche", (4, 2.9, -11), (1, 1, 15), "bois")
+M.cube("pioche", "collier", (3.5, 2.4, -11.5), (2, 2, 2), "acier")
+M.cube("pioche", "fer", (4, .4, -11.6), (1, 6, 2), "acier", gonfle=.15)
+M.cube("pioche", "pointe_haut", (4, 5.8, -11), (1, 4, 1), "acier", tourne=(24, 0, 0), pivot=(4.5, 6, -10.6))
+M.cube("pioche", "pointe_bas", (4, -3, -11), (1, 4, 1), "acier", tourne=(-24, 0, 0), pivot=(4.5, .8, -10.6))
+M.membre("leg", 3, 3, "chitine", haut=.5); M.membre("shin", 2, 2, "chitine_noire", haut=.5); M.pied("foot", 3, 5, "chitine_noire", hauteur=1, talon=1.5)
+M.tient("pioche", repos=-28)
+M._au_dessus_du_sol = lambda *a: None                                            # la pioche reste levee, visible devant lui
+M.animer_bipede(lourdeur=.1, penche=9, pas=3); del M._au_dessus_du_sol
+for t, v in zip(M.anims["death"]["temps"], M.anims["death"]["V"]):          # grosse tete : il repose plus haut
+    r, p, e = v["body"]; v["body"] = (r, p + [0, 4.5 * doux(min(1, max(0, (t - .75) / .45))), 0], e)
+M.frappe_haute("attack", 1.0); M.frappe_large("swing", 1.0); M.apparition("spawn", 1.2)
+M.enregistrer(SORTIE / "piochon.bbmodel")

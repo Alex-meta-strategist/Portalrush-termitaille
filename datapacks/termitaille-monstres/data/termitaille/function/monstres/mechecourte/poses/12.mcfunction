@@ -1,0 +1,10 @@
+# Mèchecourte, animation « crochet », pose 12
+scoreboard players set @s moteur.pose 13
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[0f,-1.05707f,-0.1371f],left_rotation:[0.0349f,0f,0f,0.9994f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[0.003f,-0.51027f,0.0681f],left_rotation:[0.0087f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[-0.4863f,-0.95477f,0.1074f],left_rotation:[-0.2244f,0.0204f,-0.0667f,0.972f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[-0.5239f,-1.25007f,0.487f],left_rotation:[-0.6003f,0.0458f,-0.0526f,0.7967f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.7191f,-1.25517f,1.0276f],left_rotation:[-0.2851f,-0.0564f,-0.0879f,0.9528f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:4,transformation:{translation:[0.4889f,-0.96917f,0.0488f],left_rotation:[-0.0174f,-0.0061f,0.0695f,0.9974f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.4956f,-1.50787f,0.5743f],left_rotation:[-0.3476f,-0.0971f,0.0352f,0.9319f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Toutes les 7 s, renverse les ennemis autour de la cible et te protège un instant",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Épique, niveau 1",
+        "color": "#f07af0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +10 Sculk",
+          "color": "#2fd6dc",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "termitaille:ecaille_pangolosse",
+      "affinites": {
+        "sculk": 10
+      }
+    },
+    "minecraft:rarity": "epic"
+  }
+}

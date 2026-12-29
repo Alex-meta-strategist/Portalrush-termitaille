@@ -1,0 +1,10 @@
+# Enclumouche, animation « chute », pose 30
+scoreboard players set @s moteur.pose 42
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-0.3598f,0.24372f,0.7981f],left_rotation:[-0.3788f,-0.073f,0.3312f,0.8611f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9192f,-0.70988f,0.1768f],left_rotation:[0f,0f,0.4286f,0.9035f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.7733f,-0.53128f,-0.4618f],left_rotation:[0f,0f,0.4286f,0.9035f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.6849f,-1.02038f,0.5054f],left_rotation:[-0.117f,0.0522f,-0.4166f,0.9f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.9192f,-0.70988f,0.1768f],left_rotation:[0f,0f,-0.4286f,0.9035f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.7733f,-0.53128f,-0.4618f],left_rotation:[0f,0f,-0.4286f,0.9035f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.6849f,-1.02038f,0.5054f],left_rotation:[-0.117f,-0.0522f,0.4166f,0.9f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

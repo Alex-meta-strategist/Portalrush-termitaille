@@ -1,0 +1,1 @@
+tellraw @s ["",{text:"  Monstres  ",color:"gray"},{text:"[Œufs]",color:"aqua",click_event:{action:"run_command",command:"/function termitaille:monstres/oeufs/recevoir"}}," ",{text:"[Retirer ceux des œufs]",color:"gray",click_event:{action:"run_command",command:"/function termitaille:monstres/retirer"}}]

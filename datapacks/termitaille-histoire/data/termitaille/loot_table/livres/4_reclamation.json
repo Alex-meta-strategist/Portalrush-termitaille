@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Réclamation"
+                },
+                "author": "Mèchecourte numéro 9",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Je demande une prime. On m'avait dit : « des cailloux, une journée normale »."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ce matin une mouche m'a pris pour un clou. Elle monte, elle fait de l'ombre, elle tombe.\n\nQuand c'est à l'ombre, bougez."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "J'ai signé leur contrat. La soupe est meilleure et personne ne crie.\n\nNe le dites pas au capitaine. Il a signé aussi."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

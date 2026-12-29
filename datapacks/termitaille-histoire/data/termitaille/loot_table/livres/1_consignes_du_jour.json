@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Consignes du jour"
+                },
+                "author": "Capitaine Barbesuie",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Équipage !\n\n6 h : café.\n7 h : dynamite.\n8 h : on cherche Gaston."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Rappel : une mèche courte, c'est dix pas. Une mèche très courte, c'est Gaston."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le mur du fond sonne creux. S'il y a quelque chose derrière, c'est à nous.\n\nS'il y a quelqu'un derrière, aussi."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

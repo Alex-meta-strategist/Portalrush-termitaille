@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_leggings",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "termitaille:armures/ouvriere_jambieres",
+              "minecraft:item_name": {
+                "text": "Jambières d'Ouvrière",
+                "color": "#2fd6dc"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "La colonie en donne une à chaque nouveau. Avec un matricule",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "Rare, niveau 1",
+                  "color": "#5ee6f0",
+                  "italic": false
+                },
+                [
+                  "",
+                  {
+                    "text": "",
+                    "font": "affinites:icones",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": " +7 Sculk",
+                    "color": "#2fd6dc",
+                    "italic": false
+                  }
+                ]
+              ],
+              "minecraft:custom_data": {
+                "armure": "termitaille:ouvriere",
+                "affinites": {
+                  "sculk": 7
+                }
+              },
+              "minecraft:rarity": "rare",
+              "minecraft:equippable": {
+                "slot": "legs",
+                "asset_id": "termitaille:ouvriere",
+                "equip_sound": "minecraft:item.armor.equip_iron"
+              },
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:enchantments": {
+                "minecraft:protection": 1,
+                "minecraft:unbreaking": 2
+              },
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:armor",
+                  "amount": 3,
+                  "operation": "add_value",
+                  "id": "minecraft:armor.leggings",
+                  "slot": "legs"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

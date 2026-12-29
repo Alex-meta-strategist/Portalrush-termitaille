@@ -1,0 +1,1 @@
+tellraw @s ["",{text:"  Habitants  ",color:"gray"},{text:"[Faire revenir]",color:"light_purple",click_event:{action:"run_command",command:"/function termitaille:habitants/reinitialiser"}}," ",{text:"[Retirer]",color:"gray",click_event:{action:"run_command",command:"/function termitaille:habitants/retirer"}}]

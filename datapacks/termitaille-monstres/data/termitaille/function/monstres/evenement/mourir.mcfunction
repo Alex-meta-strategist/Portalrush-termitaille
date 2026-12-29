@@ -1,0 +1,5 @@
+# Le moteur demande « mourir » : on répond avec la fonction du bon monstre.
+execute if entity @s[tag=termitaille.monstres.racine.piochon] run return run function termitaille:monstres/piochon/mourir
+execute if entity @s[tag=termitaille.monstres.racine.mechecourte] run return run function termitaille:monstres/mechecourte/mourir
+execute if entity @s[tag=termitaille.monstres.racine.enclumouche] run return run function termitaille:monstres/enclumouche/mourir
+execute if entity @s[tag=termitaille.monstres.racine.pangolosse] run return run function termitaille:monstres/pangolosse/mourir

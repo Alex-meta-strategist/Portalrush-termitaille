@@ -1,0 +1,79 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "termitaille:armes/ecaille_pangolosse",
+              "minecraft:item_name": {
+                "text": "Écaille de Pangolosse",
+                "color": "gold"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "Toutes les 7 s, renverse les ennemis autour de la cible et te protège un instant",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "Épique, niveau 1",
+                  "color": "#f07af0",
+                  "italic": false
+                },
+                [
+                  "",
+                  {
+                    "text": "",
+                    "font": "affinites:icones",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": " +10 Sculk",
+                    "color": "#2fd6dc",
+                    "italic": false
+                  }
+                ]
+              ],
+              "minecraft:custom_data": {
+                "arme": "termitaille:ecaille_pangolosse",
+                "affinites": {
+                  "sculk": 10
+                }
+              },
+              "minecraft:rarity": "epic",
+              "minecraft:max_stack_size": 1,
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "amount": 4.4,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "amount": -2.5,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:max_damage": 2200,
+              "minecraft:enchantments": {
+                "minecraft:unbreaking": 3
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

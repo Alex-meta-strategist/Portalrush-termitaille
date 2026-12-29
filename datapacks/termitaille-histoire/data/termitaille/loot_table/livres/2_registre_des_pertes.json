@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Registre des pertes"
+                },
+                "author": "Le quartier-maître",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Lundi : douze poutres.\nMardi : douze poutres et l'échelle.\nMercredi : la porte."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Jeudi, on a monté la garde devant les poutres.\n\nVendredi : la chaise du garde."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Elles ne volent pas. Elles rangent. J'ai vu mes poutres : triées par taille.\n\nC'est mieux fait que chez nous."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

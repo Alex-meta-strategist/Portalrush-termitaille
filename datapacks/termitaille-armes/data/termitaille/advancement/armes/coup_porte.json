@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "coup": {
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "rewards": {
+    "function": "termitaille:armes/coup_porte"
+  }
+}

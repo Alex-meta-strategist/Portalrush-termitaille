@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "termitaille:ouvriere"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "termitaille:ouvriere"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "pioche_piochon": {
+    "nom": "Pioche de Piochon",
+    "couleur": "gold",
+    "description": "Une vraie pioche. Chaque quatrième coup donne de l'élan",
+    "objet": "iron_pickaxe",
+    "degats": 4.7,
+    "coups_par_seconde": 1.6,
+    "usure": 900,
+    "enchantements": {
+      "efficiency": 2
+    },
+    "pouvoir": true,
+    "rarete": "uncommon",
+    "affinite": "sculk"
+  },
+  "crochet_mecheur": {
+    "nom": "Crochet de Mèchecourte",
+    "couleur": "red",
+    "description": "Un coup sur quatre fait sauter un pétard sur la cible",
+    "objet": "iron_sword",
+    "degats": 5,
+    "coups_par_seconde": 1.6,
+    "usure": 1000,
+    "pouvoir": true,
+    "rarete": "uncommon",
+    "affinite": "sculk"
+  },
+  "enclume_volante": {
+    "nom": "Enclume volante",
+    "couleur": "dark_aqua",
+    "description": "Un coup sur trois écrase et ralentit tout autour de la cible",
+    "objet": "iron_axe",
+    "degats": 9.3,
+    "coups_par_seconde": 0.85,
+    "usure": 1200,
+    "pouvoir": true,
+    "rarete": "rare",
+    "affinite": "sculk"
+  },
+  "ecaille_pangolosse": {
+    "nom": "Écaille de Pangolosse",
+    "couleur": "gold",
+    "description": "Toutes les 7 s, renverse les ennemis autour de la cible et te protège un instant",
+    "objet": "iron_sword",
+    "degats": 5.4,
+    "coups_par_seconde": 1.5,
+    "usure": 2200,
+    "enchantements": {
+      "unbreaking": 3
+    },
+    "pouvoir": true,
+    "rarete": "epic",
+    "affinite": "sculk"
+  }
+}

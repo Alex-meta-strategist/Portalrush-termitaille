@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Ce qui roule"
+                },
+                "author": "Gravé dans la paroi",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Il est venu pour manger. Il est resté pour les murs."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Nous avons bâti la salle ronde pour l'occuper. Des murs bien lisses. Il adore.\n\nPendant qu'il rebondit, il ne mange pas."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Au bout de quelques murs la tête lui tourne. Il se couche sur le dos et rit.\n\nPersonne n'a jamais osé en profiter."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
